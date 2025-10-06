@@ -1,0 +1,276 @@
+{
+  "heading": "Coding And Decoding",
+  "topics": [
+    {
+      "heading": "Coding And Decoding",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "If <b style='color:blue'>BAT</b> is coded as <b style='color:blue'>CBU</b>, then <b style='color:blue'>HEN</b> is coded as:",
+    "options": [
+      {"text": "IFN"},
+      {"text": "IEO"},
+      {"text": "IFO"},
+      {"text": "IFM"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": "If <b style='color:blue'>LION</b> is coded as <b style='color:blue'>MJPO</b>, then <b style='color:blue'>COW</b> is coded as:",
+    "options": [
+      {"text": "DPX"},
+      {"text": "CPX"},
+      {"text": "DQX"},
+      {"text": "DOW"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "If <b style='color:blue'>CAT</b> is coded as <b style='color:blue'>TAC</b>, then <b style='color:blue'>MANGO </b>is coded as:",
+    "options": [
+      {"text": "AGNOM"},
+      {"text": "OGNAM"},
+      {"text": "GNOMA"},
+      {"text": "None"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "If <b style='color:blue'>FISH</b> is coded as 42, then <b style='color:blue'>BIRD</b> is coded as:",
+    "options": [
+      {"text": "32"},
+      {"text": "33"},
+      {"text": "34"},
+      {"text": "35"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "If <b style='color:blue'>SUN</b> is coded as 54, then <b style='color:blue'>STAR</b> is coded as:",
+    "options": [
+      {"text": "57"},
+      {"text": "58"},
+      {"text": "56"},
+      {"text": "59"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "If <b style='color:blue'>ROSE</b> is coded as 57, then <b style='color:blue'>TREE</b> is coded as:",
+    "options": [
+      {"text": "45"},
+      {"text": "46"},
+      {"text": "47"},
+      {"text": "48"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": "<br><img width='70%' src='./assests/images/1.png'><br>Using the above symbols, what will be the code for <b style='color:blue'>CAT</b>?",
+    "options": [
+      {"image": "./assests/option/1.png"},
+      {"image": "./assests/option/2.png"},
+      {"image": "./assests/option/3.png"},
+      {"image": "./assests/option/4.png"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "<br><img width='60%' src='./assests/images/2.png'><br>Using the above symbols, what will be the code for <b style='color:blue'>VOLE</b>?",
+    "options": [
+      {"image": "./assests/option/5.png"},
+      {"image": "./assests/option/6.png"},
+      {"image": "./assests/option/7.png"},
+      {"image": "./assests/option/8.png"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "<br><img width='60%' src='./assests/images/3.png'><br>Using the above symbols, what will be the code for <b style='color:blue'>DRIB</b>?",
+    "options": [
+      {"image": "./assests/option/9.png"},
+      {"image": "./assests/option/10.png"},
+      {"image": "./assests/option/11.png"},
+      {"image": "./assests/option/12.png"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "State true and false to the following statement.<br>Given <b style='color:blue'>STOP→POTS</b>, the word <b style='color:blue'>NOTE</b> would be coded as <b style='color:blue'>ETON</b>.",
+    "options": [
+      {"text": "True"},
+      {"text": "False"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "If a code shows <b style='color:blue'>KEY → ICW</b>, the claim “The rule is add +2 to every letter” is True or False?",
+    "options": [
+      {"text": "True"},
+      {"text": "False"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "Given <b style='color:blue'>MAP → 13–1–16</b>, the statement “M is 13 in the alphabet” is True or False?",
+    "options": [
+      {"text": "True"},
+      {"text": "False"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "If <b style='color:blue'>BOX → 40</b>, the statement “B+O+X = 2+14+24” is True or False?",
+    "options": [
+      {"text": "True"},
+      {"text": "False"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "<br><img width='50%' src='./assests/images/4.png'><br>On the basis of above symbols, the claim “☼☾ means NIGHT DAY” is True or False?",
+    "options": [
+      {"text": "True"},
+      {"text": "False"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "<br><img width='70%' src='./assests/images/5.png'><br>On the basis of above symbols, the statement “● stands for A” is True or False?",
+    "options": [
+      {"text": "True"},
+      {"text": "False"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "Who is Right?<br>Pattern: <b style='color:blue'>CAR → RAC.</b><br>Ben is saying that the code is made by reversing the letters of the word.<br>And Noah is saying that each letter is moved one place forward in the alphabet.",
+    "options": [
+      {"text": "Ben"},
+      {"text": "Noah"},
+      {"text": "Both"},
+      {"text": "Neither"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "Who is Right?<br><b style='color:blue'>BEE → 12</b><br>Catherine is saying that 12 is the addition of letter positions.<br>And Lily is saying that 12 is the product of letter positions.",
+    "options": [
+      {"text": "Catherine"},
+      {"text": "Lily"},
+      {"text": "Both"},
+      {"text": "Neither"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "Who is Right?<br>MAP → 13–1–16.<br>Oliver is saying that the letters are written as their place numbers.<br>And Henry is saying that the letters are written as one less than their place numbers.",
+    "options": [
+      {"text": "Oliver"},
+      {"text": "Henry"},
+      {"text": "Both"},
+      {"text": "Neither"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "<br><img width='70%' src='./assests/images/5.png'><br>On the basis of the above symbols, who is Right?<br>Jack is saying that ▲ stands for N.<br>And Charlie is saying that ▲ stands for T.",
+    "options": [
+      {"text": "Jack"},
+      {"text": "Charlie"},
+      {"text": "Both"},
+      {"text": "Neither"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "<br><img width='70%' src='./assests/images/7.png'><br>On the basis of the above symbols, who is Right?<br>Henry is saying that the third symbol stands for O.<br>And Arthur is saying that the third symbol stands for V.",
+    "options": [
+      {"text": "Henry"},
+      {"text": "Arthur"},
+      {"text": "Both"},
+      {"text": "Neither"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 21,
+    "question": "If the code for <b style='color:blue'>SUN</b> by adding positions is <b style='color:blue'>19 + 21 + 14 = 54</b>, what is the sum code for <b style='color:blue'>CAP</b>?<br><img width='35%' src='./assests/images/8.png'>",
+    "options": [
+      {"text": "19"},
+      {"text": "20"},
+      {"text": "21"},
+      {"text": "22"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "If <b style='color:blue'>DUCK → KCUD</b>, then <b style='color:blue'>BEE</b> will be coded as?<br><img width='35%' src='./assests/images/9.png'>",
+    "options": [
+      {"text": "DDA"},
+      {"text": "FFC"},
+      {"text": "EEB"},
+      {"text": "None"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 23,
+    "question": "If the code for <b style='color:blue'>RAT</b> by adding positions is <b style='color:blue'>18 + 1 + 20 = 39</b>, what is the sum code for <b style='color:blue'>HEN</b>?<br><img width='35%' src='./assests/images/10.png'>",
+    "options": [
+      {"text": "31"},
+      {"text": "29"},
+      {"text": "37"},
+      {"text": "27"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 24,
+    "question": "If <b style='color:blue'>OWL</b> is coded as <b style='color:blue'>15–23–12</b>, then <b style='color:blue'>ANT</b> is coded as:<br><img width='35%' src='./assests/images/11.png'>",
+    "options": [
+      {"text": "1 - 14 - 19"},
+      {"text": "2 - 13 - 20"},
+      {"text": "1 - 14 - 20"},
+      {"text": "None"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 25,
+    "question": "If <b style='color:blue'>COW</b> is coded as <b style='color:blue'>DPX</b>, then <b style='color:blue'>ANT</b> is coded as:<br><img width='35%' src='./assests/images/12.png'>",
+    "options": [
+      {"text": "CNU"},
+      {"text": "BOU"},
+      {"text": "BOT"},
+      {"text": "None"}
+    ],
+    "answer": 1
+  }
+]
+
+
+      
+    }
+  ]
+}
